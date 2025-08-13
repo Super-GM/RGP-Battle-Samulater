@@ -1,0 +1,14 @@
+D:\tasks of iti\C# TASKS FOR ME\RPG Battle Simulater\bin\Debug\net8.0\RPG Battle Simulater.exe
+D:\tasks of iti\C# TASKS FOR ME\RPG Battle Simulater\bin\Debug\net8.0\RPG Battle Simulater.deps.json
+D:\tasks of iti\C# TASKS FOR ME\RPG Battle Simulater\bin\Debug\net8.0\RPG Battle Simulater.runtimeconfig.json
+D:\tasks of iti\C# TASKS FOR ME\RPG Battle Simulater\bin\Debug\net8.0\RPG Battle Simulater.dll
+D:\tasks of iti\C# TASKS FOR ME\RPG Battle Simulater\bin\Debug\net8.0\RPG Battle Simulater.pdb
+D:\tasks of iti\C# TASKS FOR ME\RPG Battle Simulater\obj\Debug\net8.0\RPG Battle Simulater.GeneratedMSBuildEditorConfig.editorconfig
+D:\tasks of iti\C# TASKS FOR ME\RPG Battle Simulater\obj\Debug\net8.0\RPG Battle Simulater.AssemblyInfoInputs.cache
+D:\tasks of iti\C# TASKS FOR ME\RPG Battle Simulater\obj\Debug\net8.0\RPG Battle Simulater.AssemblyInfo.cs
+D:\tasks of iti\C# TASKS FOR ME\RPG Battle Simulater\obj\Debug\net8.0\RPG Battle Simulater.csproj.CoreCompileInputs.cache
+D:\tasks of iti\C# TASKS FOR ME\RPG Battle Simulater\obj\Debug\net8.0\RPG Battle Simulater.dll
+D:\tasks of iti\C# TASKS FOR ME\RPG Battle Simulater\obj\Debug\net8.0\refint\RPG Battle Simulater.dll
+D:\tasks of iti\C# TASKS FOR ME\RPG Battle Simulater\obj\Debug\net8.0\RPG Battle Simulater.pdb
+D:\tasks of iti\C# TASKS FOR ME\RPG Battle Simulater\obj\Debug\net8.0\RPG Battle Simulater.genruntimeconfig.cache
+D:\tasks of iti\C# TASKS FOR ME\RPG Battle Simulater\obj\Debug\net8.0\ref\RPG Battle Simulater.dll

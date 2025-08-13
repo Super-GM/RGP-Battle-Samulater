@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\tasks of iti\\C# TASKS FOR ME\\RPG Battle Simulater\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3A3C6893-CBF8-4134-853E-3ED91069106A}|RPG Battle Simulater.csproj|d:\\tasks of iti\\c# tasks for me\\rpg battle simulater\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A3C6893-CBF8-4134-853E-3ED91069106A}|RPG Battle Simulater.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A3C6893-CBF8-4134-853E-3ED91069106A}|RPG Battle Simulater.csproj|d:\\tasks of iti\\c# tasks for me\\rpg battle simulater\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A3C6893-CBF8-4134-853E-3ED91069106A}|RPG Battle Simulater.csproj|solutionrelative:character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A3C6893-CBF8-4134-853E-3ED91069106A}|RPG Battle Simulater.csproj|d:\\tasks of iti\\c# tasks for me\\rpg battle simulater\\warrior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A3C6893-CBF8-4134-853E-3ED91069106A}|RPG Battle Simulater.csproj|solutionrelative:warrior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A3C6893-CBF8-4134-853E-3ED91069106A}|RPG Battle Simulater.csproj|d:\\tasks of iti\\c# tasks for me\\rpg battle simulater\\knight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A3C6893-CBF8-4134-853E-3ED91069106A}|RPG Battle Simulater.csproj|solutionrelative:knight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Knight.cs",
+              "DocumentMoniker": "D:\\tasks of iti\\C# TASKS FOR ME\\RPG Battle Simulater\\Knight.cs",
+              "RelativeDocumentMoniker": "Knight.cs",
+              "ToolTip": "D:\\tasks of iti\\C# TASKS FOR ME\\RPG Battle Simulater\\Knight.cs",
+              "RelativeToolTip": "Knight.cs",
+              "ViewState": "AgIAABkAAABgZmZmZmY+wBsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T13:49:38.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Warrior.cs",
+              "DocumentMoniker": "D:\\tasks of iti\\C# TASKS FOR ME\\RPG Battle Simulater\\Warrior.cs",
+              "RelativeDocumentMoniker": "Warrior.cs",
+              "ToolTip": "D:\\tasks of iti\\C# TASKS FOR ME\\RPG Battle Simulater\\Warrior.cs",
+              "RelativeToolTip": "Warrior.cs",
+              "ViewState": "AgIAAAgAAAAwMzMzMzM7wAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T13:43:33.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Character.cs",
+              "DocumentMoniker": "D:\\tasks of iti\\C# TASKS FOR ME\\RPG Battle Simulater\\Character.cs",
+              "RelativeDocumentMoniker": "Character.cs",
+              "ToolTip": "D:\\tasks of iti\\C# TASKS FOR ME\\RPG Battle Simulater\\Character.cs",
+              "RelativeToolTip": "Character.cs",
+              "ViewState": "AgIAABQAAAAgMzMzMzMhwBQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T13:31:48.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\tasks of iti\\C# TASKS FOR ME\\RPG Battle Simulater\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\tasks of iti\\C# TASKS FOR ME\\RPG Battle Simulater\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAQAAAAQAAAAAAAzwB0AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T13:30:53.24Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
